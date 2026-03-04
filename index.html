@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programación con objetos</title>
+</head>
+<body>
+    <h1>Programación con objetos</h1>
+
+    <script>
+        class Alumno {
+            constructor(nombre, numeroMatricula, poblacion) {
+                this.nombre = nombre;
+                this.numeroMatricula = numeroMatricula;
+                this.poblacion = poblacion;
+            }
+
+            saludar() {
+                alert("Me llamo " + this.nombre);
+            }
+        }
+
+        let jaqueline = new Alumno("Jaqueline", 2344, "Benalmádena");
+        let cletus = new Alumno("Cletus", 8199, "Cartagena");
+
+        let alumno1 = {
+            nombre: "Cletus",
+            saludar: function () {
+                alert("Hola me llamo " + this.nombre);
+            },
+            numeroMatricula: 12345678,
+            direccion: {
+                poblacion: "Cartagena",
+                calle: "San Bondad",
+                numero: "11",
+                cp: "71200"
+            }
+        };
+
+        let alumno2 = {
+            nombre: "Jaqueline",
+            saludar: function () {
+                alert("Hola me llamo " + this.nombre);
+            },
+            numeroMatricula: 5432169,
+            direccion: {
+                poblacion: "Benalmádena",
+                calle: "Cristóbal II",
+                numero: "3",
+                cp: "14500"
+            }
+        };
+
+        console.log(alumno1.direccion.poblacion);
+        cletus.saludar();
+        jaqueline.saludar();
+    </script>
+</body>
+</html>
